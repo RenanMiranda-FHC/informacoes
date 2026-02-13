@@ -1,0 +1,32 @@
+@media (max-width: 768px) {
+  .informacoes-top-container h2 {
+    font-size: 28px;
+  }
+
+  .informacoes-top-container {
+    padding: 0 20px;
+  }
+
+  .informacoes-bottom {
+    flex-direction: column;
+    padding: 0;
+  }
+
+  .btn-produto {
+    justify-content: space-between;
+    height: 74px;
+    width: 353px;
+  }
+
+  .informacoes-bottom-padding {
+    padding: 64px 20px;
+  }
+
+  .btn-text {
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+  }
+
+
+}
